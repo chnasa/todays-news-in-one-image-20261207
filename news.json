@@ -6,7 +6,7 @@
  },
  "masthead": {
   "date": "Monday 7 December 2026",
-  "deck": "34 dated, sourced stories  •  all 6 continents  •  Gambia decides, Rome meets, Virgin crews strike",
+  "deck": "9 stories dated 7 Dec + 25 background 6 Dec, all sourced  •  all 6 continents",
   "title": "THE WORLD IN ONE DAY"
  },
  "monday": {
@@ -76,26 +76,32 @@
  },
  "numbers": [
   {
+   "date": "6 DEC",
    "label": "car bomb at Reko Diq mine, Pakistan",
    "value": "2,000 kg"
   },
   {
+   "date": "7 DEC",
    "label": "votes for Barrow — 39.31%, Gambia",
    "value": "309,674"
   },
   {
+   "date": "6 DEC",
    "label": "killed in Fujian tunnel fire, China",
    "value": "26"
   },
   {
+   "date": "6 DEC",
    "label": "recorded in South Australia",
    "value": "45°C"
   },
   {
+   "date": "6 DEC",
    "label": "teen accounts hit by Australia under-16 ban",
    "value": "1.5 million"
   },
   {
+   "date": "6 DEC",
    "label": "stars in ESA Gaia map released 6 Dec",
    "value": "2 billion"
   }
@@ -231,7 +237,7 @@
     "icon": "chart",
     "kicker": "INDIA  •  ECONOMY",
     "num": "G9",
-    "source": "JagranJosh — 7 Dec"
+    "source": "JagranJosh — decision 5 Dec"
    },
    {
     "badge": "CLAIM",

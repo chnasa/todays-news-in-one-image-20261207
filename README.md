@@ -6,7 +6,7 @@
 
 **Bounty:** https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202 — $4, Growth, 10 paid places. Entries close 7 Dec 2026 23:15 WIB.
 
-A deterministic program that draws one newspaper front page (1024×1024 PNG) summing up world news for **Monday 7 December 2026**: **34 dated, sourced stories from all 6 continents**.
+A deterministic program that draws one newspaper front page (1024×1024 PNG) summing up world news for **Monday 7 December 2026**: **9 stories dated 7 Dec + 25 background stories from 6 Dec, all sourced, from all 6 continents**.
 
 ## The page
 
@@ -30,7 +30,7 @@ Python 3.12+ with Pillow, stdlib only otherwise. No network, no wall clock, no u
 ## Files
 
 - `main.py` — the program (draws the page with Pillow)
-- `news.json` — all 34 stories, numbers, due-today agenda and date-check items
+- `news.json` — all 34 stories (9 dated 7 Dec, 25 background 6 Dec), numbers, due-today agenda and date-check items
 - `entry.png` — the rendered page (1024×1024)
 
 ## License

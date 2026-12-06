@@ -327,7 +327,7 @@ def build(data, fonts):
            font=sans_b(17), fill=GOLD_L)
     d.text((16, 30), data["masthead"]["date"], font=serif_b(46), fill=(255, 255, 255))
     d.text((16, 80), data["masthead"]["deck"], font=sans(14), fill=GOLD_L)
-    box = "34 STORIES  •  ALL 6 CONTINENTS"
+    box = "9 FROM MONDAY  •  25 WEEKEND"
     bw = int(d.textlength(box, font=sans_b(13))) + 24
     d.rounded_rectangle([W - 16 - bw, 12, W - 16, 40], radius=4,
                         outline=GOLD, width=2)
@@ -343,6 +343,11 @@ def build(data, fonts):
         if i:
             d.line([x - 4, 122, x - 4, 158], fill=LINE, width=1)
         d.text((x, 120), n["value"], font=serif_b(20), fill=NAVY)
+        # date tag right after the value: 7 DEC (today, purple) vs 6 DEC
+        # (weekend background, muted) — panel R1 asked for a date per number.
+        vw = d.textlength(n["value"], font=serif_b(20))
+        d.text((x + vw + 4, 125), n["date"], font=sans_b(9),
+               fill=PURPLE if n["date"] == "7 DEC" else MUTED)
         draw_wrapped(d, n["label"], sans(10), x, 142, cw - 10, MUTED, lh=11)
 
     # ---- MONDAY header 166..184
@@ -387,7 +392,9 @@ def build(data, fonts):
         tw = 484 - 96
         badge(d, 524 + 484 - 12 - 78, hy0 + 6, hero["badge"], F)
         yy = hy0 + 8
-        yy, _ = draw_wrapped(d, hero["headline"], serif_b(16), tx, yy, tw, INK, lh=19)
+        # 15pt (was 16pt): "LE PEN MEETS MELONI IN ROME" ended ~3px from the
+        # CLAIM badge; at 15pt it ends ~15px before it.
+        yy, _ = draw_wrapped(d, hero["headline"], serif_b(15), tx, yy, tw, INK, lh=19)
         draw_wrapped_max(d, hero["deck"], sans(12), tx, yy + 1, tw, INK, 2, lh=14)
         d.text((tx, hy1 - 12), hero["source"] + "  •  " + hero["kicker"],
                font=sans(10), fill=MUTED)
@@ -456,7 +463,7 @@ def build(data, fonts):
         d.text((gx + 8, gy + gh - 11), c["source"], font=sans(9), fill=MUTED)
 
     # ---- briefs header 716..732
-    d.text((16, 734), "ALSO ON MONDAY — WEEKEND BRIEFS  (BACKGROUND, 6 DEC)",
+    d.text((16, 734), "WEEKEND BRIEFS — BACKGROUND, 6 DECEMBER",
            font=sans_b(12), fill=NAVY)
     d.line([16, 750, W - 16, 750], fill=GOLD, width=2)
 
