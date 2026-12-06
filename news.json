@@ -6,7 +6,7 @@
  },
  "masthead": {
   "date": "Monday 7 December 2026",
-  "deck": "9 stories dated 7 Dec + 25 background 6 Dec, all sourced  •  all 6 continents",
+  "deck": "10 stories dated 7 Dec + 25 background 6 Dec, all sourced  •  all 6 continents",
   "title": "THE WORLD IN ONE DAY"
  },
  "monday": {
@@ -28,6 +28,20 @@
     "title": "BAILEY SPEAKS"
    }
   ],
+  "also_today": [
+   {
+    "note": "JagranJosh, 7 Dec, CLAIM",
+    "title": "BOJ REPORTED TO RAISE RATE TO 1.5%"
+   },
+   {
+    "note": "Sumi.news, 7 Dec",
+    "title": "SPM LEAK CHARGES IN IPOH"
+   },
+   {
+    "note": "JagranJosh, 7 Dec",
+    "title": "INDIA TRADING RULES IN FORCE"
+   }
+  ],
   "heroes": [
    {
     "badge": "CLAIM",
@@ -43,7 +57,7 @@
     "headline": "VIRGIN CREW STRIKE TODAY",
     "kicker": "AUSTRALIA  •  STRIKE",
     "num": "3",
-    "source": "TravelTourister — 4 Dec 2026"
+    "source": "TravelTourist — announced 4 Dec"
    }
   ],
   "label": "MONDAY 7 DECEMBER  —  TODAY'S NEWS",

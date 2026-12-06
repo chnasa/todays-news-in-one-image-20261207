@@ -327,7 +327,7 @@ def build(data, fonts):
            font=sans_b(17), fill=GOLD_L)
     d.text((16, 30), data["masthead"]["date"], font=serif_b(46), fill=(255, 255, 255))
     d.text((16, 80), data["masthead"]["deck"], font=sans(14), fill=GOLD_L)
-    box = "9 FROM MONDAY  •  25 WEEKEND"
+    box = "10 FROM MONDAY  •  25 WEEKEND"
     bw = int(d.textlength(box, font=sans_b(13))) + 24
     d.rounded_rectangle([W - 16 - bw, 12, W - 16, 40], radius=4,
                         outline=GOLD, width=2)
@@ -399,20 +399,25 @@ def build(data, fonts):
         d.text((tx, hy1 - 12), hero["source"] + "  •  " + hero["kicker"],
                font=sans(10), fill=MUTED)
 
-    # ---- DUE TODAY strip 346..380
-    d.rounded_rectangle([16, 346, W - 16, 380], radius=4, fill=(232, 222, 178),
+    # ---- DUE TODAY strip 346..393 (was ..380: +13 for the ALSO TODAY line)
+    d.rounded_rectangle([16, 346, W - 16, 393], radius=4, fill=(232, 222, 178),
                         outline=LINE, width=1)
     d.text((28, 350), "DUE TODAY — NO RESULTS YET  (results not released at press time)",
            font=sans_b(12), fill=NAVY)
     due = data["monday"]["due_today"]
     items_line = "  •  ".join("%s (%s)" % (it["title"], it["note"]) for it in due)
     d.text((28, 365), items_line, font=sans(11), fill=INK)
+    # ALSO TODAY line (10pt: measured 942px < 980px available; 11pt was 1037px)
+    also = data["monday"]["also_today"]
+    also_line = "ALSO TODAY — " + "  •  ".join(
+        "%s (%s)" % (it["title"], it["note"]) for it in also)
+    d.text((28, 379), also_line, font=sans(10), fill=INK)
 
-    # ---- WEEKEND header 384..402
-    section_bar(d, 382, data["weekend"]["label"], F)
+    # ---- WEEKEND header 395..415 (shifted +13 for the taller DUE TODAY strip)
+    section_bar(d, 395, data["weekend"]["label"], F)
 
-    # ---- Reko row 404..540 : lead + 2 heroes
-    y0, y1 = 402, 538
+    # ---- Reko row 415..551 : lead + 2 heroes
+    y0, y1 = 415, 551
     wlead = data["weekend"]["lead"]
     card_box(d, 16, y0, 500, y1 - y0)
     d.rectangle([16, y0, 16 + 132, y1], fill=(233, 214, 178))
@@ -444,13 +449,13 @@ def build(data, fonts):
         d.text((tx2, hy1 - 12), hero["source"] + "  •  " + hero["kicker"],
                font=sans(10), fill=MUTED)
 
-    # ---- grid G1..G10  542..714 (2 rows x 86)
+    # ---- grid G1..G10  553..745 (2 rows x 86)
     grid = data["weekend"]["grid"]
     gw, gh, gap = 192, 94, 8
     for idx, c in enumerate(grid):
         r, col = divmod(idx, 5)
         gx = 16 + col * (gw + gap)
-        gy = 540 + r * (gh + 4)
+        gy = 553 + r * (gh + 4)
         card_box(d, gx, gy, gw, gh)
         num_disc(d, gx + 8, gy + 7, 18, c["num"], F, fill=NAVY, fg=GOLD_L)
         d.text((gx + 30, gy + 9), c["kicker"], font=sans_b(10), fill=NAVY)
@@ -463,16 +468,16 @@ def build(data, fonts):
         d.text((gx + 8, gy + gh - 11), c["source"], font=sans(9), fill=MUTED)
 
     # ---- briefs header 716..732
-    d.text((16, 734), "WEEKEND BRIEFS — BACKGROUND, 6 DECEMBER",
+    d.text((16, 747), "WEEKEND BRIEFS — BACKGROUND, 6 DECEMBER",
            font=sans_b(12), fill=NAVY)
-    d.line([16, 750, W - 16, 750], fill=GOLD, width=2)
+    d.line([16, 763, W - 16, 763], fill=GOLD, width=2)
 
-    # ---- briefs 736..910 (2 cols x 6 rows, 29 each)
+    # ---- briefs 767..923 (2 cols x 6 rows, 29 each)
     briefs = data["weekend"]["briefs"]
     for idx, b in enumerate(briefs):
         r, col = divmod(idx, 2)
         bx = 16 + col * 496
-        by = 754 + r * 27
+        by = 767 + r * 27
         full = b["lead"] + " — " + b["rest"]
         lines = wrap(d, full, sans(12), 488)
         lead_w = d.textlength(b["lead"] + " — ", font=sans_b(12))
@@ -486,21 +491,21 @@ def build(data, fonts):
                 d.text((bx, y), line, font=sans(12), fill=INK)
             y += 13
 
-    # ---- DATE CHECK 918..960
-    d.rounded_rectangle([16, 918, W - 16, 960], radius=4, fill=(232, 222, 178),
+    # ---- DATE CHECK 931..973
+    d.rounded_rectangle([16, 931, W - 16, 973], radius=4, fill=(232, 222, 178),
                         outline=GOLD, width=1)
     dc = data["date_check"]
-    d.text((28, 922), "DATE CHECK — NOT 7 DECEMBER, SO LEFT OUT:",
+    d.text((28, 935), "DATE CHECK — NOT 7 DECEMBER, SO LEFT OUT:",
            font=sans_b(12), fill=NAVY)
     items = dc.split(":", 1)[1].strip()
-    draw_wrapped(d, items, sans(11), 28, 936, W - 56, INK, lh=12)
+    draw_wrapped(d, items, sans(11), 28, 949, W - 56, INK, lh=12)
 
-    # ---- footer 950..1024 (navy)
-    d.rectangle([0, 962, W, H], fill=NAVY)
-    d.rectangle([0, 962, W, 965], fill=GOLD)
+    # ---- footer 975..1024 (navy; shifted +13, legend/note compressed 4px)
+    d.rectangle([0, 975, W, H], fill=NAVY)
+    d.rectangle([0, 975, W, 978], fill=GOLD)
     leg = data["footer"]["legend"]
-    yy, _ = draw_wrapped(d, leg, sans(12), 16, 970, W - 32, (235, 235, 235), lh=14)
-    d.text((16, 1000), data["footer"]["note"], font=sans(12), fill=GOLD_L)
+    yy, _ = draw_wrapped(d, leg, sans(12), 16, 980, W - 32, (235, 235, 235), lh=14)
+    d.text((16, 1008), data["footer"]["note"], font=sans(12), fill=GOLD_L)
     return img
 
 
