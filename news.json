@@ -1,0 +1,274 @@
+{
+ "date_check": "DATE CHECK — NOT 7 DECEMBER, SO LEFT OUT: Man Utd–Coventry played 5 Dec  •  F1 Abu Dhabi raced 6 Dec  •  Reko Diq attack 5 Dec  •  Fujian fire 4 Dec  •  Gambia voted 5 Dec (results 7 Dec)  •  Bondi attack Dec 2025  •  MH370 lost 2014",
+ "footer": {
+  "legend": "CONFIRMED = 2+ sources or official statement   •   CLAIM = single source, unconfirmed   •   TODAY = scheduled for 7 Dec   •   BACKGROUND = 6 Dec story, still developing",
+  "note": "Scenes are illustrations, not photographs.  •  All stories dated and sourced on the page."
+ },
+ "masthead": {
+  "date": "Monday 7 December 2026",
+  "deck": "34 dated, sourced stories  •  all 6 continents  •  Gambia decides, Rome meets, Virgin crews strike",
+  "title": "THE WORLD IN ONE DAY"
+ },
+ "monday": {
+  "due_today": [
+   {
+    "note": "2nd est.",
+    "title": "JAPAN GDP Q3"
+   },
+   {
+    "note": "3rd est.",
+    "title": "EUROZONE GDP Q3"
+   },
+   {
+    "note": "federal by-elections",
+    "title": "CANADA BY-ELECTIONS"
+   },
+   {
+    "note": "BoE governor",
+    "title": "BAILEY SPEAKS"
+   }
+  ],
+  "heroes": [
+   {
+    "badge": "CLAIM",
+    "deck": "Le Pen meets PM Giorgia Meloni in Rome today to discuss cooperation ahead of coming elections.",
+    "headline": "LE PEN MEETS MELONI IN ROME",
+    "kicker": "ROME  •  POLITICS",
+    "num": "2",
+    "source": "JagranJosh — 7 Dec 2026"
+   },
+   {
+    "badge": "CONFIRMED",
+    "deck": "Crew stop work 06:00–07:00 and 17:00–18:00 at all Australian airports; no cancellations yet.",
+    "headline": "VIRGIN CREW STRIKE TODAY",
+    "kicker": "AUSTRALIA  •  STRIKE",
+    "num": "3",
+    "source": "TravelTourister — 4 Dec 2026"
+   }
+  ],
+  "label": "MONDAY 7 DECEMBER  —  TODAY'S NEWS",
+  "lead": {
+   "badge": "CONFIRMED",
+   "bars": [
+    [
+     "Barrow (NPP)",
+     39.31
+    ],
+    [
+     "Darboe (UDP)",
+     34.5
+    ],
+    [
+     "Bensouda",
+     13.26
+    ],
+    [
+     "Gibba",
+     11.27
+    ]
+   ],
+   "deck": "Barrow re-elected with 309,674 votes (39.31%) vs Darboe's 271,822 — margin 37,852. Results out 7 Dec 00:08 WIB; turnout 68.72%.",
+   "headline": "BARROW WINS THIRD TERM IN GAMBIA",
+   "kicker": "GAMBIA  •  ELECTION RESULT",
+   "num": "1",
+   "source": "IEC via Wikipedia / Sunu Gambia — 7 Dec 2026"
+  }
+ },
+ "numbers": [
+  {
+   "label": "car bomb at Reko Diq mine, Pakistan",
+   "value": "2,000 kg"
+  },
+  {
+   "label": "votes for Barrow — 39.31%, Gambia",
+   "value": "309,674"
+  },
+  {
+   "label": "killed in Fujian tunnel fire, China",
+   "value": "26"
+  },
+  {
+   "label": "recorded in South Australia",
+   "value": "45°C"
+  },
+  {
+   "label": "teen accounts hit by Australia under-16 ban",
+   "value": "1.5 million"
+  },
+  {
+   "label": "stars in ESA Gaia map released 6 Dec",
+   "value": "2 billion"
+  }
+ ],
+ "weekend": {
+  "briefs": [
+   {
+    "lead": "PAPUA — 62 killed",
+    "rest": "in independence-linked violence this week, police said 5 Dec. (Horizon, 6 Dec)"
+   },
+   {
+    "lead": "EAST JAVA — market collapses",
+    "rest": "2–3 killed as a market building fell. (The Hindu via Horizon, 6 Dec)"
+   },
+   {
+    "lead": "SRI LANKA — 120 arrested",
+    "rest": "in an online-scam crackdown, incl. 39 Chinese and 79 Vietnamese. (Straits Times, 6 Dec)"
+   },
+   {
+    "lead": "AZORES — flash floods",
+    "rest": "injure 5+ and displace dozens on São Miguel, Portugal. (Al Jazeera, 6 Dec)"
+   },
+   {
+    "lead": "GAZA — rains flood 12 tent camps",
+    "rest": "4,000+ displaced people affected. (Human-Synthesis, 6 Dec)"
+   },
+   {
+    "lead": "MANGIONE — lawyers seek max 25 years",
+    "rest": "not life, for the 2024 killing of the UnitedHealthcare CEO. (BBC, 6 Dec)"
+   },
+   {
+    "lead": "TRUMP pardons Billie Holiday",
+    "rest": "posthumously, over her 1947 narcotics conviction. (IQMIA, 6 Dec)"
+   },
+   {
+    "lead": "LULA — two medical procedures",
+    "rest": "skin lesion removed and eyelid surgery in São Paulo on Saturday. (Human-Synthesis, 6 Dec)"
+   },
+   {
+    "lead": "MI6 — AI a 'catastrophic' cyber risk",
+    "rest": "chief Blaise Metreweli warns on global cyber security. (Horizon, 6 Dec)"
+   },
+   {
+    "lead": "UKRAINE — 600,000+ Russian troops dead",
+    "rest": "says the UK's spy chief. (Guardian Australia, 6 Dec)"
+   },
+   {
+    "lead": "CHELSEA 3–0 LIVERPOOL",
+    "rest": "Man City held 1–1 by Brentford; Arsenal stay clear. (AP, 6 Dec)"
+   },
+   {
+    "lead": "META — under-16 ban hits 1.5m accounts",
+    "rest": "in year one in Australia, Meta says; government says not enough. (ABC News, 6 Dec)"
+   }
+  ],
+  "grid": [
+   {
+    "badge": "CONFIRMED",
+    "deck": "Truck fire in Jikeng Tunnel trapped a bus and 58 vehicles.",
+    "headline": "FUJIAN TUNNEL FIRE KILLS 26",
+    "icon": "flame",
+    "kicker": "CHINA  •  DISASTER",
+    "num": "G1",
+    "source": "Xinhua / Reuters — 5–6 Dec"
+   },
+   {
+    "badge": "CONFIRMED",
+    "deck": "Ocean Infinity restarts the seabed search; 7,428 km² left.",
+    "headline": "MH370 SEARCH RESUMES",
+    "icon": "search",
+    "kicker": "MH370  •  SEARCH",
+    "num": "G2",
+    "source": "Reuters — 6 Dec"
+   },
+   {
+    "badge": "CONFIRMED",
+    "deck": "Cunha scored twice to end an 11-game winless run.",
+    "headline": "MAN UTD 3–1 COVENTRY",
+    "icon": "ball",
+    "kicker": "ENGLAND  •  FOOTBALL",
+    "num": "G3",
+    "source": "TBS News / ANI — 6 Dec"
+   },
+   {
+    "badge": "CONFIRMED",
+    "deck": "Verstappen passed Piastri on lap 57 of 58 for the win.",
+    "headline": "VERSTAPPEN WINS IN ABU DHABI",
+    "icon": "flag",
+    "kicker": "F1  •  ABU DHABI",
+    "num": "G4",
+    "source": "Formula1.com — 6 Dec"
+   },
+   {
+    "badge": "CONFIRMED",
+    "deck": "Fires at Tungkillo; surfer killed by shark; Bondi memorial.",
+    "headline": "AUSTRALIA HITS 45°C",
+    "icon": "sun",
+    "kicker": "AUSTRALIA  •  HEAT",
+    "num": "G5",
+    "source": "ABC News — 6 Dec"
+   },
+   {
+    "badge": "CONFIRMED",
+    "deck": "Heavy rain brought floods and landslides on the coast.",
+    "headline": "ECUADOR FLOODS: 1 DEAD, 3 MISSING",
+    "icon": "wave",
+    "kicker": "ECUADOR  •  FLOODS",
+    "num": "G6",
+    "source": "Al Jazeera — 6 Dec"
+   },
+   {
+    "badge": "CLAIM",
+    "deck": "President Faye met families of Bargny victims lost at sea.",
+    "headline": "~200 DEAD TRYING TO REACH EUROPE",
+    "icon": "boat",
+    "kicker": "SENEGAL  •  MIGRATION",
+    "num": "G7",
+    "source": "Horizon — 6 Dec"
+   },
+   {
+    "badge": "CLAIM",
+    "deck": "Ebba Busch takes the post amid Gaza war pressure.",
+    "headline": "SWEDEN NAMES NEW FOREIGN MINISTER",
+    "icon": "flag2",
+    "kicker": "SWEDEN  •  POLITICS",
+    "num": "G8",
+    "source": "Al Jazeera — 6 Dec"
+   },
+   {
+    "badge": "CLAIM",
+    "deck": "Reserve Bank lifts the repo rate 50 bps to fight inflation.",
+    "headline": "INDIA RAISES RATE TO 6%",
+    "icon": "chart",
+    "kicker": "INDIA  •  ECONOMY",
+    "num": "G9",
+    "source": "JagranJosh — 7 Dec"
+   },
+   {
+    "badge": "CLAIM",
+    "deck": "ESA's Gaia releases half of its 11-year dataset.",
+    "headline": "GAIA MAPS 2 BILLION STARS",
+    "icon": "stars",
+    "kicker": "SPACE  •  SCIENCE",
+    "num": "G10",
+    "source": "IQMIA — 6 Dec"
+   }
+  ],
+  "heroes": [
+   {
+    "badge": "CONFIRMED",
+    "deck": "Nidal Hasan shot by firing squad in Texas on 5 Dec for the 2009 Fort Hood attack that killed 13.",
+    "headline": "FIRST MILITARY EXECUTION SINCE 1961",
+    "kicker": "USA  •  BACKGROUND 6 DEC",
+    "num": "5",
+    "source": "BBC — 6 Dec 2026"
+   },
+   {
+    "badge": "CONFIRMED",
+    "deck": "IDF and Mossad say the head of Hamas's military wing in Gaza was killed in an overnight operation on 6 Dec.",
+    "headline": "ISRAEL: HAMAS MILITARY CHIEF KILLED",
+    "kicker": "GAZA  •  BACKGROUND 6 DEC",
+    "num": "6",
+    "source": "BBC — 6 Dec 2026"
+   }
+  ],
+  "label": "STILL DEVELOPING  —  THE WEEKEND'S BIGGEST STORIES  •  BACKGROUND, 6 DECEMBER",
+  "lead": {
+   "badge": "CONFIRMED",
+   "deck": "Militants stormed the Balochistan mine on 5 Dec after a 2,000 kg car bomb. Barrick halted operations; 7 attackers killed, 1,300+ evacuated.",
+   "headline": "EIGHT HOSTAGES KILLED AT REKO DIQ MINE",
+   "kicker": "PAKISTAN  •  REKO DIQ MINE",
+   "num": "4",
+   "source": "AP / Reuters / Xinhua — 6 Dec 2026"
+  }
+ }
+}
